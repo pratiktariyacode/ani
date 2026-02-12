@@ -1,7 +1,8 @@
 # ani
 
 pratik tariya dev
-
+admin panel link 
+https://ani-admin-panel.vercel.app/login
 ## Getting Started
 
 This project is a starting point for a Flutter application.
